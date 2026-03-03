@@ -22,6 +22,6 @@ Puede observar un ejemplo del diseño y estructura en el archivo: "Proyecto Port
 
 <p>Para ir hacia la página, puedes hacer clic en el banner debajo de este texto:</p>
 
-<a href="http://ramadrez.ddns.net">
+<a href="http://ramadreznerio.ddns.net">
   <img src="https://imgur.com/iQXksvE.png" alt="Banner Ramadrez" style="max-width:100%; cursor:pointer;">
 </a>
